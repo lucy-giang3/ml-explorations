@@ -1,0 +1,28 @@
+# Environments, datasets and personal camera samples
+.venv/
+venv/
+data/
+.env
+.env.*
+*.pem
+*.key
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Keep the small demo checkpoint
+checkpoints/*
+!checkpoints/rps_model.pth
+*.pth
+!checkpoints/rps_model.pth
+*.pt
+
+# Local backups and original hand photos
+webapp/save/
+webapp/rock.png
+webapp/paper.png
+webapp/scissors.png
+*.log
+.vscode/
+.idea/
+Thumbs.db

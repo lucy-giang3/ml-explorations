@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#ffffff">
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="shell">
+      <header class="top">
+        <h1>Rock Paper Scissors</h1>
+        <p class="model-status" id="modelStatus">Checking model…</p>
+      </header>
+
+      <section class="scoreboard" aria-label="Score">
+        <div class="score" id="playerScoreBlock">
+          <span class="score-name">You</span>
+          <strong class="score-number" id="playerScore">0</strong>
+          <span class="pips" id="playerPips" aria-hidden="true"><i></i><i></i><i></i></span>
+        </div>
+        <p class="round-label" id="roundLabel" aria-live="polite">First to 3 wins</p>
+        <div class="score score-right" id="opponentScoreBlock">
+          <span class="score-name">Computer</span>
+          <strong class="score-number" id="opponentScore">0</strong>
+          <span class="pips" id="opponentPips" aria-hidden="true"><i></i><i></i><i></i></span>
+        </div>
+      </section>
+
+      <section class="arena" aria-label="Game board">
+        <article class="panel" id="playerPanel">
+          <header class="panel-head">
+            <h2>You</h2>
+            <span class="camera-status" id="cameraStatus"><span class="status-dot"></span>Camera off</span>
+          </header>
+          <div class="stage camera-stage" id="cameraStage">
+            <video id="cameraVideo" autoplay playsinline muted></video>
+            <div class="camera-guide" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+            <p class="camera-hint" id="cameraHint">Keep your hand inside the frame</p>
+            <div class="camera-placeholder" id="cameraPlaceholder">
+              <div class="placeholder-hands" aria-hidden="true">
+                <img src="rock.svg" alt="">
+                <img src="paper.svg" alt="">
+                <img src="scissors.svg" alt="">
+              </div>
+              <strong>Turn on your camera</strong>
+              <span>Show rock, paper or scissors to play</span>
+            </div>
+            <div class="move-tag" id="playerMoveChip" hidden><span>Your move</span><strong id="playerMoveText">Rock</strong></div>
+          </div>
+          <footer class="panel-foot">
+            <div class="prediction"><span class="foot-label">Detected</span><strong id="predictionText">Waiting for camera</strong></div>
+            <button id="cameraButton" class="button button-outline" type="button">Turn on camera</button>
+          </footer>
+          <div class="feedback-bar" id="feedbackBar" hidden>
+            <span>Wrong guess? Label this frame:</span>
+            <div><button type="button" data-feedback="rock">Rock</button><button type="button" data-feedback="paper">Paper</button><button type="button" data-feedback="scissors">Scissors</button></div>
+          </div>
+        </article>
+
+        <article class="panel" id="opponentPanel">
+          <header class="panel-head">
+            <h2>Computer</h2>
+            <span class="camera-status" id="opponentStatus">Waiting</span>
+          </header>
+          <div class="stage hand-stage" id="handStage" data-state="idle">
+            <div class="hand-empty" id="handEmpty">Waiting for a round</div>
+            <img class="hand-image" id="handImage" alt="" hidden>
+            <div class="move-tag move-tag-left" id="opponentMoveChip" hidden><span>Computer's move</span><strong id="opponentMoveText">Rock</strong></div>
+          </div>
+          <footer class="panel-foot">
+            <div class="prediction"><span class="foot-label">Says</span><strong id="opponentMessage">Waiting for a round.</strong></div>
+          </footer>
+        </article>
+      </section>
+
+      <section class="controls">
+        <div class="result" aria-live="polite">
+          <strong id="resultTitle">Ready?</strong>
+          <span id="resultDescription">Turn on your camera, then start a round.</span>
+        </div>
+        <button class="button button-solid" id="playButton" type="button" disabled><span id="playButtonText">Start a round</span></button>
+      </section>
+
+      <footer class="app-footer">Camera video stays on this device.</footer>
+    </main>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="app.js" defer></script>
+  </body>
+</html>
+
