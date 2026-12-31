@@ -1,0 +1,5 @@
+{
+  "model_id": "Qwen/Qwen3-4B",
+  "adapter_dir": "models/final_adapter",
+  "max_new_tokens": 256
+}

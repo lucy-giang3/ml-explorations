@@ -1,0 +1,26 @@
+# Local environments and downloaded data
+.venv/
+venv/
+.env
+.kaggle/
+data/
+
+# Notebook runtime files
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+
+# Model weights and generated artifacts
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+*.gguf
+checkpoint-*/
+outputs/
+results/
+
+# Logs and temporary files
+*.log
+*.tmp

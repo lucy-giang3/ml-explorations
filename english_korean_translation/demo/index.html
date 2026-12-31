@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'" />
+    <title>Translation Model</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <div>
+          <h1>Translation Model</h1>
+        </div>
+        <div class="model-status" id="model-status" role="status" aria-live="polite">
+          <span class="status-dot"></span><span id="status-label">Connecting to model…</span>
+        </div>
+      </header>
+
+      <section class="workspace" aria-label="Translation workspace">
+        <div class="section-heading">
+          <h2>English to Korean</h2>
+        </div>
+        <div class="panes">
+          <div class="pane">
+            <label class="pane-label" for="source-text">English text</label>
+            <textarea id="source-text" maxlength="8000" placeholder="Type or paste English text here…" spellcheck="true"></textarea>
+            <div class="pane-footer">
+              <span id="char-count">0 / 8,000</span>
+              <button class="text-button" id="clear-button" type="button">Clear</button>
+            </div>
+          </div>
+          <section class="pane" aria-label="Korean translation">
+            <span class="pane-label">Korean translation</span>
+            <div id="translation" class="translation empty" aria-live="polite">Your translation will appear here.</div>
+            <div class="pane-footer result-footer">
+              <span>Qwen3-4B</span>
+              <button class="text-button" id="copy-button" type="button" disabled>Copy</button>
+            </div>
+          </section>
+        </div>
+        <div class="action-row">
+          <span class="keyboard-hint">The first model load may take a while.</span>
+          <button class="translate-button" id="translate-button" type="button" disabled><span id="button-label">Loading model…</span></button>
+        </div>
+        <p class="error-message" id="error-message" role="alert" hidden></p>
+      </section>
+      <footer class="footnote">
+        <span>Review important translations for accuracy.</span>
+        <span id="adapter-hint">Model setup required</span>
+      </footer>
+    </main>
+    <script src="renderer.js"></script>
+  </body>
+</html>
+
