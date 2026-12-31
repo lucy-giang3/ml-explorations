@@ -7,6 +7,7 @@ A collection of machine learning experiments I built to explore different techni
 | Project | What I explored | Demo |
 | --- | --- | --- |
 | [English–Korean Translation](english_korean_translation/README.md) | Fine-tuned Qwen3-4B with QLoRA on parallel text, evaluated translations with BLEU and chrF, and built an Electron interface backed by a local Python service. | [Electron demo and setup](english_korean_translation/demo/README.md) |
+| [Computer Vision Classifier](computer_vision_classifier/README.md) | Fine-tuned MobileNetV3 Small to recognize rock, paper, and scissors from webcam frames and built a local browser game around the classifier. | [Web game setup](computer_vision_classifier/README.md#run-the-game) |
 | [Subtitle Plugin](subtitle-plugin/README.md) | Transcribed video speech with faster-whisper, translated SRT dialogue with Gemini, and built a Chromium extension for synchronized subtitle overlays. | [Browser extension setup](subtitle-plugin/README.md#load-the-extension) |
 | [Reddit Sarcasm Detection](reddit_sarcasm_detection/README.md) | Compared TF-IDF logistic regression with fine-tuned BERT, including experiments on parent-comment context, inference latency, and error patterns. | — |
 | [Amazon Review Sentiment Analysis](reviews_sentiment_analysis/README.md) | Compared classical text classifiers using cross-validation and held-out evaluation, inspected influential phrases and errors, and exported a reusable sentiment pipeline. | [Streamlit app](reviews_sentiment_analysis/app.py) |
@@ -22,4 +23,5 @@ Open a project README for its dataset source, dependencies, setup commands, resu
 ## About
 
 I use these projects to practice the full experiment workflow, from preparing data and selecting models to evaluating errors and building small interfaces. The results reflect the datasets and settings described in each project.
+
 
