@@ -1,0 +1,40 @@
+# Credentials and local settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*.json
+*service-account*.json
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# External tools and generated media
+ffmpeg/
+ffmpeg-*/
+*.exe
+*.dll
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.webm
+*.wav
+*.mp3
+*.srt
+*.vtt
+
+# Local editor and log files
+.vscode/
+.idea/
+*.log
+*.tmp
+.DS_Store
+Thumbs.db

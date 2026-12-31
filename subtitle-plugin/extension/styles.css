@@ -1,0 +1,78 @@
+.subtitle-overlay-host {
+  position: relative !important;
+}
+
+.html5-video-player.subtitle-overlay-host {
+  position: relative !important;
+}
+
+#custom-subtitle-overlay {
+  position: absolute;
+  z-index: 2147483646;
+  left: 50%;
+  bottom: 8%;
+  transform: translateX(-50%);
+  display: flex;
+  width: min(92%, 1100px);
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+  box-sizing: border-box;
+  pointer-events: none;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+}
+
+#custom-subtitle-overlay .subtitle-overlay-text {
+  max-width: 100%;
+  padding: 0.28em 0.65em;
+  border-radius: 5px;
+  background: rgb(0 0 0 / 78%);
+  color: #fff;
+  font-size: clamp(16px, 2.8vw, 30px);
+  font-weight: 700;
+  line-height: 1.35;
+  text-shadow: 0 1px 2px #000;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  visibility: hidden;
+  pointer-events: auto;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+}
+
+#custom-subtitle-overlay.subtitle-dragging .subtitle-overlay-text {
+  cursor: grabbing;
+}
+
+#custom-subtitle-overlay.subtitle-visible .subtitle-overlay-text {
+  visibility: visible;
+}
+
+#custom-subtitle-overlay .subtitle-overlay-controls {
+  display: flex;
+  gap: 6px;
+  pointer-events: auto;
+  user-select: none;
+  opacity: 0.75;
+  transition: opacity 120ms ease;
+}
+
+#custom-subtitle-overlay:hover .subtitle-overlay-controls {
+  opacity: 1;
+}
+
+#custom-subtitle-overlay .subtitle-overlay-controls button {
+  border: 1px solid rgb(255 255 255 / 30%);
+  border-radius: 4px;
+  padding: 4px 8px;
+  background: rgb(0 0 0 / 75%);
+  color: white;
+  font: 600 12px/1.2 Arial, Helvetica, sans-serif;
+  cursor: pointer;
+}
+
+#custom-subtitle-overlay .subtitle-overlay-controls button:hover {
+  background: #1769e0;
+}
