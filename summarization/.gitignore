@@ -1,0 +1,15 @@
+# Local data, environments, and generated artifacts
+data/
+!data/cnn_dailymail_manifest.json
+checkpoints/
+*.pt
+*.pth
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+!data/
+!data/README.md

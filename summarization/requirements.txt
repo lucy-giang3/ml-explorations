@@ -1,0 +1,7 @@
+torch>=2.1
+rouge-score>=0.1.2
+pytest>=7.0
+# Optional corpus download/preparation:
+# datasets>=2.18
+# Optional dense sentence embeddings:
+# sentence-transformers>=2.2

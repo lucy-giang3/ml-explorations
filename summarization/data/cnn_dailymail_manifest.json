@@ -1,0 +1,31 @@
+{
+  "dataset": "abisee/cnn_dailymail",
+  "config": "3.0.0",
+  "seed": 17,
+  "shuffle_buffer": 10000,
+  "limits": {
+    "train": 5000,
+    "validation": 500,
+    "test": 500
+  },
+  "splits": {
+    "train": {
+      "examples": 5000,
+      "skipped_short_or_empty": 1,
+      "mean_article_words": 669.0,
+      "mean_summary_words": 47.3
+    },
+    "validation": {
+      "examples": 500,
+      "skipped_short_or_empty": 0,
+      "mean_article_words": 653.4,
+      "mean_summary_words": 55.0
+    },
+    "test": {
+      "examples": 500,
+      "skipped_short_or_empty": 0,
+      "mean_article_words": 653.8,
+      "mean_summary_words": 53.4
+    }
+  }
+}
